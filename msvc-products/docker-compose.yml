@@ -1,0 +1,11 @@
+version: '3.5'
+
+services:
+  my-microservicios-products:
+    container_name: my-microservicios-products
+    image: mysql:5.7.31
+    ports:
+      - "3306:3306"
+    environment:
+      MYSQL_DATABASE: db_springboot_cloud
+      MYSQL_ROOT_PASSWORD: root
